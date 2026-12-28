@@ -7,6 +7,8 @@
   <img alt="Version" src="https://img.shields.io/badge/version-1.34.84-informational">
 </p>
 
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
@@ -19,13 +21,14 @@ The free edition does everything described here. The paid Professional tier, 19.
 
 ## Screenshots
 
-![Speccy summary window listing operating system, CPU, RAM, motherboard and graphics with temperatures](screenshots/speccy_2026_summary.png)
+![Speccy summary window listing operating system, CPU, RAM, motherboard and graphics with temperatures](screenshots/speccy-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **One summary page:** The Summary tab groups CPU, RAM, motherboard, graphics, storage, network and operating system in a single scrollable list with the key numbers already filled in.
 - **Hardware details:** Deeper tabs list CPU instructions and cache, memory module part numbers with timings, BIOS version and date, graphics card properties, drive model, S.M.A.R.T. rounds and network adapters with IP and MAC.
@@ -35,7 +38,14 @@ The free edition does everything described here. The paid Professional tier, 19.
 - **Drive health and running time:** The storage tab shows capacity, free space, file system and the drive's reported health attributes, plus how many hours the disk has been powered on.
 - **Small footprint:** The tool installs in one pass, idles at a few MB of memory and does not run a background service or a browser engine.
 
-## How it works
+## What's new in 1.34.84
+
+- **One summary page**
+- **Hardware details**
+- **Live temperature readings**
+- **Snapshot, XML and text export**
+
+## How to install
 
 1. Run the installer from the download page and let it finish. The free edition needs no email or account.
 2. Open Speccy. The Summary tab appears first and fills in as the scan runs, which takes a few seconds.
@@ -113,6 +123,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: speccy 2026 · speccy 2026 free download · speccy 2026 full version · speccy 2026 offline installer · speccy 2026 windows 11 · speccy 2026 windows 10 · speccy 2026 setup · speccy 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
