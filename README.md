@@ -10,7 +10,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_speccy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Speccy 2026 is Piriform's system information utility, build 1.34.84, and it answers a plain question fast: what hardware is inside this PC? The Summary page shows the operating system, CPU with its socket and clock speed, RAM sticks with channel and timings, motherboard and BIOS, graphics cards, storage drives and network adapters on one screen, and each block opens into a fuller report.
@@ -24,7 +24,7 @@ The free edition does everything described here. The paid Professional tier, 19.
 ![Speccy summary window listing operating system, CPU, RAM, motherboard and graphics with temperatures](screenshots/speccy-2026-1.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_speccy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -121,7 +121,7 @@ Yes. File -> Save snapshot writes a file you can send; XML and text exports are 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_speccy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
