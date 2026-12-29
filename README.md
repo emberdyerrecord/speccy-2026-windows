@@ -29,7 +29,6 @@ The free edition does everything described here. The paid Professional tier, 19.
 
 ## Features
 
-
 - **One summary page:** The Summary tab groups CPU, RAM, motherboard, graphics, storage, network and operating system in a single scrollable list with the key numbers already filled in.
 - **Hardware details:** Deeper tabs list CPU instructions and cache, memory module part numbers with timings, BIOS version and date, graphics card properties, drive model, S.M.A.R.T. rounds and network adapters with IP and MAC.
 - **Live temperature readings:** Sensor values stream while the window stays open, so you can watch CPU and GPU temperatures rise under load and fall back at idle.
@@ -123,9 +122,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_speccy-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: speccy 2026 · speccy 2026 free download · speccy 2026 full version · speccy 2026 offline installer · speccy 2026 windows 11 · speccy 2026 windows 10 · speccy 2026 setup · speccy 2026 x64*
 
 ## Credits
 
